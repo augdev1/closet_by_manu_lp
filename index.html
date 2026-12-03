@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Closet By Manu — Lookbook Fim de Ano em Manaus. Reserve seus looks de Natal e Réveillon para provador físico no Parque das Laranjeiras ou delivery no mesmo dia." />
+  <title>Closet By Manu — Lookbook Fim de Ano | Parque das Laranjeiras, Manaus</title>
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/favicon.svg" />
+
+  <!-- Tipografia Editorial Contemporânea -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            manuBlack: '#0B0B0C',
+            manuWhite: '#FFFFFF',
+            manuSurface: '#F8FAFC',
+            manuStone: '#F4F3F1',
+            manuBlush: '#FDF2F6',
+            manuAccent: '#C83E6B',
+            manuAccentDark: '#9F2B51',
+            manuLine: '#E6E4E0'
+          },
+          fontFamily: {
+            display: ['"Outfit"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="/styles/main.css" />
+</head>
+<body data-page="home" class="bg-manuWhite text-manuBlack selection:bg-manuAccent selection:text-white pb-24 md:pb-0">
+  <!-- Barra de progresso de scroll -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- =========================================================================
+       1. HEADER COM GLASMORFISMO NO SCROLL & MENU ACESSÍVEL
+       ========================================================================= -->
+  <header id="site-header" class="site-header sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 py-3 flex items-center justify-between gap-2 sm:gap-3">
+      <!-- Identidade Oficial -->
+      <a href="/" class="flex items-center gap-2.5 sm:gap-3 group min-w-0">
+        <img
+          src="/assets/favicon.svg"
+          alt="Logo Closet By Manu"
+          width="44"
+          height="44"
+          class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl shadow-sm shrink-0 transition-transform duration-300 group-hover:scale-105"
+        />
+        <div class="min-w-0">
+          <span class="font-display font-extrabold text-base sm:text-xl tracking-tight text-manuBlack block leading-none truncate">
+            Closet By Manu
+          </span>
+          <span class="font-sans text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.12em] sm:tracking-[0.18em] text-manuAccent block mt-1 truncate">
+            @CLOSET.MANU • MANAUS
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-7 text-xs font-bold uppercase tracking-widest text-stone-700">
+        <a href="#destaques" class="hover:text-manuAccent transition py-2">Destaques</a>
+        <a href="/catalogo" class="hover:text-manuAccent transition py-2">Catálogo Completo</a>
+        <a href="#provador" class="hover:text-manuAccent transition py-2">Provador &amp; Reserva</a>
+        <a href="#endereco" class="hover:text-manuAccent transition py-2">Loja Flores</a>
+      </nav>
+
+      <!-- Ações + Menu Hambúrguer Mobile -->
+      <div class="flex items-center gap-2">
+        <a
+          href="https://www.instagram.com/Closet.Manu/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden lg:inline-flex touch-target rounded-xl border border-manuLine bg-white/80 hover:border-manuBlack text-manuBlack font-bold text-xs uppercase tracking-wider px-4 py-2.5 items-center justify-center transition"
+        >
+          Instagram ↗
+        </a>
+        <a
+          href="#provador"
+          aria-label="Ir para a sacola de reserva"
+          class="touch-target rounded-xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold text-xs uppercase tracking-wider px-3.5 sm:px-5 py-2.5 inline-flex items-center justify-center gap-2 shadow-sm transition"
+        >
+          <span>Sacola</span>
+          <span id="nav-bag-badge" class="bg-white text-manuAccent font-mono text-xs font-extrabold px-2 py-0.5 rounded-lg">0</span>
+        </a>
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          class="md:hidden touch-target w-11 h-11 rounded-xl border border-manuLine bg-white/90 text-manuBlack flex items-center justify-center hover:border-manuBlack transition cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Drawer Mobile Acessível -->
+    <div id="mobile-nav-drawer" class="hidden md:hidden border-t border-manuLine bg-white/95 backdrop-blur-lg px-4 py-4 space-y-2">
+      <a href="#destaques" class="mobile-nav-link touch-target flex items-center justify-between rounded-xl px-4 py-3 font-bold text-sm text-manuBlack hover:bg-manuStone">
+        <span>Destaques do Drop</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="/catalogo" class="mobile-nav-link touch-target flex items-center justify-between rounded-xl px-4 py-3 font-bold text-sm text-manuAccent bg-manuBlush">
+        <span>Catálogo Completo</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="#provador" class="mobile-nav-link touch-target flex items-center justify-between rounded-xl px-4 py-3 font-bold text-sm text-manuBlack hover:bg-manuStone">
+        <span>Provador &amp; Reserva</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="#endereco" class="mobile-nav-link touch-target flex items-center justify-between rounded-xl px-4 py-3 font-bold text-sm text-manuBlack hover:bg-manuStone">
+        <span>Loja Flores • Endereço</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================================
+         2. HERO CINEMATOGRÁFICO COM KEN BURNS + OVERLAY CONTRASTE >= 4.5:1
+         ========================================================================= -->
+    <section class="hero-kenburns-stage relative min-h-[600px] lg:min-h-[680px] flex items-center border-b border-manuLine">
+      <!-- Camada Ken Burns (Crossfade automático) -->
+      <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=85"
+          alt="Editorial Closet By Manu Fim de Ano"
+          class="hero-slide is-active"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=1600&q=85"
+          alt="Looks selecionados Closet By Manu Manaus"
+          class="hero-slide"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=85"
+          alt="Curadoria de festas Natal e Réveillon"
+          class="hero-slide"
+        />
+      </div>
+
+      <!-- Overlay translúcido para contraste editorial garantido -->
+      <div class="hero-overlay absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+
+      <!-- Elementos decorativos Parallax acelerados por GPU -->
+      <div
+        data-parallax="0.16"
+        aria-hidden="true"
+        class="hidden lg:block absolute -right-24 top-12 w-80 h-80 rounded-full bg-manuAccent/25 blur-3xl pointer-events-none"
+      ></div>
+      <div
+        data-parallax="-0.12"
+        aria-hidden="true"
+        class="hidden lg:block absolute left-1/3 bottom-6 w-64 h-64 rounded-full bg-pink-400/15 blur-3xl pointer-events-none"
+      ></div>
+
+      <!-- Conteúdo Principal do Hero -->
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-14 lg:py-20 w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md border border-white/25 text-white font-mono text-xs font-bold uppercase px-4 py-2 rounded-full">
+            <span class="w-2 h-2 rounded-full bg-pink-400"></span>
+            <span>COLEÇÃO NATAL &amp; RÉVEILLON • PROVADOR EM FLORES</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[56px] leading-[1.06] tracking-tight text-white">
+            Looks desejados de dezembro, sem esperar resposta no Direct.
+          </h1>
+
+          <p class="text-base sm:text-lg text-stone-200 leading-relaxed max-w-xl">
+            Escolha seus favoritos do lookbook, selecione seu tamanho (<strong class="text-white">P, M, G</strong>) e envie sua reserva pronta direto para o WhatsApp da <strong class="text-white">Closet By Manu</strong>.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+            <a
+              href="/catalogo"
+              class="touch-target rounded-2xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold uppercase tracking-wider text-xs sm:text-sm px-8 py-4 flex items-center justify-center gap-2 shadow-xl shadow-black/30 transition"
+            >
+              <span>Explorar Lookbook Completo</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a
+              id="hero-wa-btn"
+              href="https://wa.me/5592994334600"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="touch-target rounded-2xl bg-white/95 hover:bg-manuBlush text-manuBlack font-bold uppercase tracking-wider text-xs sm:text-sm px-7 py-4 flex items-center justify-center gap-2 shadow-lg transition"
+            >
+              <span>WhatsApp (92) 99433-4600 ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Cartão Editorial de Confiança -->
+        <div class="lg:col-span-5" data-parallax="-0.08">
+          <div class="rounded-3xl bg-manuBlack/75 backdrop-blur-xl border border-white/20 p-6 sm:p-7 text-white space-y-5 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-white/15 pb-4">
+              <div>
+                <span class="font-mono text-[11px] text-pink-300 uppercase tracking-widest block">AVALIAÇÃO GOOGLE</span>
+                <span class="font-display font-extrabold text-2xl text-white mt-0.5 block">★★★★★ 5.0</span>
+              </div>
+              <span class="font-mono text-xs font-bold uppercase bg-manuAccent text-white px-3 py-1.5 rounded-full">
+                DROP FESTAS ’26
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3.5 text-sm">
+              <div class="rounded-2xl bg-white/10 border border-white/10 p-3.5">
+                <span class="font-mono text-[11px] font-bold text-pink-300 uppercase block">PROVADOR FÍSICO</span>
+                <span class="font-semibold text-white">Cj. Pq. das Palmeiras, Flores</span>
+              </div>
+              <div class="rounded-2xl bg-white/10 border border-white/10 p-3.5">
+                <span class="font-mono text-[11px] font-bold text-pink-300 uppercase block">DELIVERY MANAUS</span>
+                <span class="font-semibold text-white">Envio rápido no mesmo dia</span>
+              </div>
+              <div class="rounded-2xl bg-white/10 border border-white/10 p-3.5">
+                <span class="font-mono text-[11px] font-bold text-pink-300 uppercase block">DOMINGO ABERTA</span>
+                <span class="font-semibold text-white">Atendimento especial • 09h às 13h</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. FAIXA EDITORIAL PARALLAX (60-30-10)
+         ========================================================================= -->
+    <section class="bg-manuSurface border-b border-manuLine py-8 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-5" data-parallax="0.05">
+        <div class="rounded-2xl bg-white border border-manuLine p-5 flex items-start gap-3.5" data-reveal>
+          <span class="w-10 h-10 rounded-xl bg-manuBlush text-manuAccent font-mono font-bold flex items-center justify-center shrink-0">01</span>
+          <div>
+            <h2 class="font-display font-bold text-base text-manuBlack">Escolha sem filas</h2>
+            <p class="text-sm text-stone-600 mt-1">Veja preços, detalhes e tamanhos disponíveis em tempo real antes de chamar no WhatsApp.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-white border border-manuLine p-5 flex items-start gap-3.5" data-reveal style="transition-delay: 80ms;">
+          <span class="w-10 h-10 rounded-xl bg-manuBlush text-manuAccent font-mono font-bold flex items-center justify-center shrink-0">02</span>
+          <div>
+            <h2 class="font-display font-bold text-base text-manuBlack">Provador reservado</h2>
+            <p class="text-sm text-stone-600 mt-1">Deixamos seus looks separados no Parque das Laranjeiras para você experimentar com calma.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-white border border-manuLine p-5 flex items-start gap-3.5" data-reveal style="transition-delay: 160ms;">
+          <span class="w-10 h-10 rounded-xl bg-manuBlush text-manuAccent font-mono font-bold flex items-center justify-center shrink-0">03</span>
+          <div>
+            <h2 class="font-display font-bold text-base text-manuBlack">Entrega expressa</h2>
+            <p class="text-sm text-stone-600 mt-1">Prefere receber em casa? Enviamos via delivery em Manaus no mesmo dia.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. DESTAQUES DO LOOKBOOK (CARDS COM BORDAS ANIMADAS + STAGGERED REVEAL)
+         ========================================================================= -->
+    <section id="destaques" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-b border-manuLine">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10" data-reveal>
+        <div>
+          <span class="font-mono text-xs uppercase tracking-[0.2em] text-manuAccent font-bold block mb-2">
+            CURADORIA EXCLUSIVA • @CLOSET.MANU
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-manuBlack leading-tight">
+            Destaques de Fim de Ano
+          </h2>
+        </div>
+
+        <a
+          href="/catalogo"
+          class="touch-target rounded-2xl border-2 border-manuBlack hover:bg-manuBlack hover:text-white text-manuBlack font-bold text-xs sm:text-sm uppercase tracking-wider px-6 py-3.5 inline-flex items-center justify-center gap-2 transition shrink-0"
+        >
+          <span>Filtrar Catálogo Completo</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <!-- Grade de 4 Destaques renderizada via JS -->
+      <div id="featured-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Renderizado via /scripts/app.js -->
+      </div>
+
+      <div class="mt-10 text-center" data-reveal>
+        <a
+          href="/catalogo"
+          class="touch-target rounded-2xl bg-manuBlack hover:bg-manuAccent text-white font-bold uppercase tracking-wider text-xs sm:text-sm px-8 py-4 inline-flex items-center justify-center gap-2.5 shadow-md transition"
+        >
+          <span>Ver Todos os 8 Looks por Categoria</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. PROVADOR & RESERVA EXPRESSA (30% ESCURO + 60% CLARO + 10% CTA)
+         ========================================================================= -->
+    <section id="provador" class="bg-manuStone border-b border-manuLine py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6" data-reveal>
+        <div class="bg-white rounded-[32px] border border-manuLine overflow-hidden studio-shadow grid grid-cols-1 lg:grid-cols-12">
+          <!-- Coluna Esquerda (Escura 30%): Resumo da Sacola -->
+          <div class="lg:col-span-5 bg-manuBlack text-white p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-widest text-pink-300 block">
+                SACOLA DE RESERVA
+              </span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-1">
+                Suas peças escolhidas
+              </h2>
+              <p class="text-sm text-stone-300 mt-2">
+                Adicione os looks acima ou no catálogo completo para garantir seu tamanho antes de ir à loja ou pedir delivery.
+              </p>
+
+              <div id="bag-list" class="mt-6 space-y-3 max-h-72 overflow-y-auto pr-1">
+                <!-- Renderizado via JS -->
+              </div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-white/15 flex items-center justify-between gap-3">
+              <div>
+                <span class="font-mono text-xs text-stone-400 uppercase block">VALOR ESTIMADO</span>
+                <span id="bag-total-price" class="font-mono font-extrabold text-2xl text-white">R$ 0,00</span>
+              </div>
+              <button
+                type="button"
+                id="clear-bag-btn"
+                class="hidden touch-target font-mono text-xs uppercase underline text-pink-300 hover:text-white px-3 py-2 cursor-pointer"
+              >
+                Limpar
+              </button>
+            </div>
+          </div>
+
+          <!-- Coluna Direita (Clara 60%): Atendimento & CTA WhatsApp -->
+          <div class="lg:col-span-7 p-6 sm:p-8 space-y-5">
+            <div>
+              <span class="font-mono text-xs font-bold uppercase tracking-wider text-manuAccent block">
+                FINALIZAR EM 1 TOQUE
+              </span>
+              <h3 class="font-display font-extrabold text-2xl text-manuBlack mt-0.5">
+                Como você quer garantir seus looks?
+              </h3>
+            </div>
+
+            <div>
+              <span class="block font-bold text-xs uppercase tracking-wider text-stone-600 mb-2">
+                1. Escolha a opção de atendimento
+              </span>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                <button type="button" data-service="Reservar para Retirar na Loja" class="service-pill pill-active touch-target rounded-xl border border-manuLine bg-manuStone text-manuBlack font-bold text-xs sm:text-sm px-3.5 py-3 text-center transition cursor-pointer">
+                  Retirar na Loja
+                </button>
+                <button type="button" data-service="Separar no Provador (Vou experimentar)" class="service-pill touch-target rounded-xl border border-manuLine bg-manuStone hover:border-manuBlack text-manuBlack font-bold text-xs sm:text-sm px-3.5 py-3 text-center transition cursor-pointer">
+                  Separar Provador
+                </button>
+                <button type="button" data-service="Delivery em Manaus" class="service-pill touch-target rounded-xl border border-manuLine bg-manuStone hover:border-manuBlack text-manuBlack font-bold text-xs sm:text-sm px-3.5 py-3 text-center transition cursor-pointer">
+                  Delivery Manaus
+                </button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="buyer-name" class="block font-bold text-xs uppercase tracking-wider text-stone-600 mb-2">
+                  2. Seu nome
+                </label>
+                <input
+                  id="buyer-name"
+                  type="text"
+                  placeholder="Ex: Juliana Lima"
+                  class="w-full min-h-[48px] rounded-xl border border-manuLine bg-manuStone focus:bg-white focus:border-manuBlack text-manuBlack text-base px-4 py-3 focus:outline-none transition"
+                />
+              </div>
+
+              <div id="buyer-neighborhood-box" class="hidden">
+                <label for="buyer-neighborhood" class="block font-bold text-xs uppercase tracking-wider text-stone-600 mb-2">
+                  3. Bairro para entrega
+                </label>
+                <input
+                  id="buyer-neighborhood"
+                  type="text"
+                  placeholder="Ex: Flores, Parque das Laranjeiras..."
+                  class="w-full min-h-[48px] rounded-xl border border-manuLine bg-manuStone focus:bg-white focus:border-manuBlack text-manuBlack text-base px-4 py-3 focus:outline-none transition"
+                />
+              </div>
+            </div>
+
+            <p id="checkout-warning" class="hidden rounded-xl bg-manuBlush border border-manuAccent text-manuAccentDark font-bold text-sm p-3.5"></p>
+
+            <button
+              id="send-whatsapp-btn"
+              type="button"
+              class="touch-target w-full rounded-2xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold uppercase tracking-wider text-sm sm:text-base py-4 px-6 shadow-lg shadow-manuAccent/25 flex items-center justify-center gap-2.5 transition cursor-pointer"
+            >
+              <span>Enviar Reserva no WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       6. LOCALIZAÇÃO EXATA & RODAPÉ LIMPO
+       ========================================================================= -->
+  <footer id="endereco" class="bg-manuBlack text-white py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="rounded-[28px] border border-white/15 bg-white/5 p-6 sm:p-9 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-5 space-y-2">
+          <span class="font-mono text-xs uppercase tracking-widest text-pink-300 font-bold block">
+            ENDEREÇO OFICIAL • FLORES
+          </span>
+          <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white">
+            Closet By Manu
+          </h3>
+          <p class="text-base font-semibold text-stone-100">
+            R. Marquês Santa Cruz, 1, SL2 — Cj. Pq. das Palmeiras, Flores
+          </p>
+          <p class="text-sm text-stone-300">
+            Parque das Laranjeiras • Manaus - AM • Instagram: @Closet.Manu
+          </p>
+        </div>
+
+        <div class="lg:col-span-4 space-y-1.5">
+          <span class="font-mono text-xs uppercase tracking-widest text-pink-300 font-bold block">
+            FUNCIONAMENTO DEZEMBRO
+          </span>
+          <p class="text-sm sm:text-base text-stone-100"><strong>Segunda a Sábado:</strong> 09h00 às 19h00</p>
+          <p class="text-sm sm:text-base text-stone-100"><strong>Domingo:</strong> 09h00 às 13h00</p>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-3">
+          <a
+            id="footer-wa-link"
+            href="https://wa.me/5592994334600"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="touch-target rounded-xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3.5 text-center flex items-center justify-center transition"
+          >
+            WhatsApp (92) 99433-4600
+          </a>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=R.+Marqu%C3%AAs+Santa+Cruz,+1+-+Flores,+Manaus+-+AM"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="touch-target rounded-xl bg-white/10 border border-white/25 hover:bg-white hover:text-manuBlack text-white font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3.5 text-center flex items-center justify-center transition"
+          >
+            Ver Rota no Maps ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-2 font-mono text-xs text-stone-400">
+        <span>CLOSET BY MANU • @CLOSET.MANU • LOOKBOOK FIM DE ANO</span>
+        <span>PARQUE DAS PALMEIRAS • FLORES, MANAUS - AM</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODAL QUICK-VIEW
+       ========================================================================= -->
+  <div id="quickview-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm p-4 flex items-center justify-center">
+    <div class="bg-white rounded-[28px] max-w-2xl w-full overflow-hidden shadow-2xl grid grid-cols-1 sm:grid-cols-12 relative">
+      <button
+        id="close-modal-btn"
+        type="button"
+        aria-label="Fechar detalhes do look"
+        class="touch-target absolute top-3 right-3 z-10 w-11 h-11 rounded-full bg-white/95 text-manuBlack hover:bg-manuBlack hover:text-white font-bold flex items-center justify-center shadow-md cursor-pointer transition"
+      >
+        ✕
+      </button>
+
+      <div class="sm:col-span-6 bg-manuStone aspect-[4/4.5] sm:aspect-auto">
+        <img id="modal-img" src="/assets/favicon.svg" alt="Preview do look selecionado" class="w-full h-full object-cover" />
+      </div>
+
+      <div class="sm:col-span-6 p-6 flex flex-col justify-between space-y-4">
+        <div>
+          <span id="modal-tag" class="font-mono text-[11px] font-bold uppercase text-manuAccent block"></span>
+          <h3 id="modal-title" class="font-display font-extrabold text-2xl text-manuBlack mt-1"></h3>
+          <p id="modal-price" class="font-mono font-extrabold text-xl text-manuAccent mt-1"></p>
+          <p id="modal-desc" class="text-sm text-stone-600 mt-3 leading-relaxed"></p>
+        </div>
+
+        <div class="space-y-3 pt-2 border-t border-manuLine">
+          <div>
+            <span class="font-mono text-[11px] font-bold uppercase text-stone-500 block mb-2">TAMANHO:</span>
+            <div id="modal-sizes" class="flex flex-wrap gap-2"></div>
+          </div>
+          <button
+            id="modal-add-btn"
+            type="button"
+            class="touch-target w-full rounded-xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 transition cursor-pointer"
+          >
+            Adicionar à Sacola
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Barra fixa inferior no celular -->
+  <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-manuBlack text-white px-4 py-3 shadow-2xl border-t border-white/10">
+    <div class="flex items-center justify-between gap-3">
+      <div>
+        <span id="mobile-bag-label" class="font-mono text-[11px] text-pink-300 uppercase block">0 PEÇAS NA SACOLA</span>
+        <span id="mobile-bag-value" class="font-mono font-extrabold text-base text-white">R$ 0,00</span>
+      </div>
+      <a href="#provador" class="touch-target rounded-xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold uppercase tracking-wider text-xs px-5 py-3 flex items-center justify-center transition">
+        Reservar Agora ↑
+      </a>
+    </div>
+  </div>
+
+  <script type="module" src="/scripts/app.js"></script>
+</body>
+</html>

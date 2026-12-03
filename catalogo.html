@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Catálogo Completo Closet By Manu — Filtre por Natal, Réveillon, Conjuntos e Presentes e reserve direto no WhatsApp." />
+  <title>Catálogo Completo — Closet By Manu | Lookbook Fim de Ano</title>
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            manuBlack: '#0B0B0C',
+            manuWhite: '#FFFFFF',
+            manuSurface: '#F8FAFC',
+            manuStone: '#F4F3F1',
+            manuBlush: '#FDF2F6',
+            manuAccent: '#C83E6B',
+            manuAccentDark: '#9F2B51',
+            manuLine: '#E6E4E0'
+          },
+          fontFamily: {
+            display: ['"Outfit"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="/styles/main.css" />
+</head>
+<body data-page="catalog" class="bg-manuWhite text-manuBlack selection:bg-manuAccent selection:text-white pb-24 md:pb-0">
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header com Glasmorfismo -->
+  <header id="site-header" class="site-header sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 py-3 flex items-center justify-between gap-2 sm:gap-3">
+      <a href="/" class="flex items-center gap-2.5 sm:gap-3 group min-w-0">
+        <img
+          src="/assets/favicon.svg"
+          alt="Logo Closet By Manu"
+          width="44"
+          height="44"
+          class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl shadow-sm shrink-0 transition-transform duration-300 group-hover:scale-105"
+        />
+        <div class="min-w-0">
+          <span class="font-display font-extrabold text-base sm:text-xl tracking-tight text-manuBlack block leading-none truncate">
+            Closet By Manu
+          </span>
+          <span class="font-sans text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.12em] sm:tracking-[0.18em] text-manuAccent block mt-1 truncate">
+            CATÁLOGO • @CLOSET.MANU
+          </span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegação do catálogo" class="hidden md:flex items-center gap-7 text-xs font-bold uppercase tracking-widest text-stone-700">
+        <a href="/" class="hover:text-manuAccent transition py-2">Início</a>
+        <a href="/catalogo" class="text-manuAccent py-2" aria-current="page">Catálogo Completo</a>
+        <a href="/#provador" class="hover:text-manuAccent transition py-2">Provador &amp; Reserva</a>
+        <a href="/#endereco" class="hover:text-manuAccent transition py-2">Loja Flores</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a
+          href="/#provador"
+          aria-label="Finalizar sacola no provador"
+          class="touch-target rounded-xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold text-xs uppercase tracking-wider px-3.5 sm:px-5 py-2.5 inline-flex items-center justify-center gap-2 shadow-sm transition"
+        >
+          <span>Sacola</span>
+          <span id="nav-bag-badge" class="bg-white text-manuAccent font-mono text-xs font-extrabold px-2 py-0.5 rounded-lg">0</span>
+        </a>
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          class="md:hidden touch-target w-11 h-11 rounded-xl border border-manuLine bg-white/90 text-manuBlack flex items-center justify-center hover:border-manuBlack transition cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav-drawer" class="hidden md:hidden border-t border-manuLine bg-white/95 backdrop-blur-lg px-4 py-4 space-y-2">
+      <a href="/" class="mobile-nav-link touch-target flex items-center justify-between rounded-xl px-4 py-3 font-bold text-sm text-manuBlack hover:bg-manuStone">
+        <span>Voltar ao Início</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="/#provador" class="mobile-nav-link touch-target flex items-center justify-between rounded-xl px-4 py-3 font-bold text-sm text-manuAccent bg-manuBlush">
+        <span>Finalizar Reserva no Provador</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="/#endereco" class="mobile-nav-link touch-target flex items-center justify-between rounded-xl px-4 py-3 font-bold text-sm text-manuBlack hover:bg-manuStone">
+        <span>Endereço &amp; Horários</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner Editorial de Catálogo -->
+    <section class="bg-manuBlack text-white py-12 sm:py-16 relative overflow-hidden">
+      <div
+        data-parallax="0.14"
+        aria-hidden="true"
+        class="absolute -right-16 -top-16 w-72 h-72 rounded-full bg-manuAccent/25 blur-3xl pointer-events-none"
+      ></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="space-y-3">
+          <a href="/" class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-pink-300 hover:text-white transition">
+            <span aria-hidden="true">←</span>
+            <span>Voltar para a página inicial</span>
+          </a>
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-white leading-tight">
+            Lookbook Completo de Fim de Ano
+          </h1>
+          <p class="text-sm sm:text-base text-stone-300 max-w-2xl">
+            Filtre por ocasião, selecione seu tamanho e adicione à sacola para reservar no provador ou pedir delivery em Manaus.
+          </p>
+        </div>
+
+        <a
+          href="/#provador"
+          class="touch-target rounded-2xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold uppercase tracking-wider text-xs sm:text-sm px-6 py-3.5 inline-flex items-center justify-center gap-2 shrink-0 transition"
+        >
+          <span>Ir para Sacola e WhatsApp</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Filtros + Grade Completa -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-9">
+        <span class="font-mono text-xs uppercase tracking-[0.2em] text-stone-500 font-bold">
+          SELECIONE A CATEGORIA:
+        </span>
+        <div id="category-bar" class="flex flex-wrap items-center gap-2">
+          <!-- Renderizado via JS -->
+        </div>
+      </div>
+
+      <div id="lookbook-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Renderizado via JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-manuBlack text-white py-10 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <span class="font-display font-extrabold text-lg block">Closet By Manu</span>
+        <span class="text-xs text-stone-400">R. Marquês Santa Cruz, 1, SL2 — Flores, Manaus - AM</span>
+      </div>
+      <a
+        href="https://wa.me/5592994334600"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="touch-target rounded-xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold text-xs uppercase tracking-wider px-5 py-3 inline-flex items-center justify-center transition"
+      >
+        WhatsApp (92) 99433-4600 ↗
+      </a>
+    </div>
+  </footer>
+
+  <!-- Modal Quick-View -->
+  <div id="quickview-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm p-4 flex items-center justify-center">
+    <div class="bg-white rounded-[28px] max-w-2xl w-full overflow-hidden shadow-2xl grid grid-cols-1 sm:grid-cols-12 relative">
+      <button
+        id="close-modal-btn"
+        type="button"
+        aria-label="Fechar detalhes do look"
+        class="touch-target absolute top-3 right-3 z-10 w-11 h-11 rounded-full bg-white/95 text-manuBlack hover:bg-manuBlack hover:text-white font-bold flex items-center justify-center shadow-md cursor-pointer transition"
+      >
+        ✕
+      </button>
+
+      <div class="sm:col-span-6 bg-manuStone aspect-[4/4.5] sm:aspect-auto">
+        <img id="modal-img" src="/assets/favicon.svg" alt="Preview do look selecionado" class="w-full h-full object-cover" />
+      </div>
+
+      <div class="sm:col-span-6 p-6 flex flex-col justify-between space-y-4">
+        <div>
+          <span id="modal-tag" class="font-mono text-[11px] font-bold uppercase text-manuAccent block"></span>
+          <h3 id="modal-title" class="font-display font-extrabold text-2xl text-manuBlack mt-1"></h3>
+          <p id="modal-price" class="font-mono font-extrabold text-xl text-manuAccent mt-1"></p>
+          <p id="modal-desc" class="text-sm text-stone-600 mt-3 leading-relaxed"></p>
+        </div>
+
+        <div class="space-y-3 pt-2 border-t border-manuLine">
+          <div>
+            <span class="font-mono text-[11px] font-bold uppercase text-stone-500 block mb-2">TAMANHO:</span>
+            <div id="modal-sizes" class="flex flex-wrap gap-2"></div>
+          </div>
+          <button
+            id="modal-add-btn"
+            type="button"
+            class="touch-target w-full rounded-xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 transition cursor-pointer"
+          >
+            Adicionar à Sacola
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Barra fixa inferior no celular -->
+  <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-manuBlack text-white px-4 py-3 shadow-2xl border-t border-white/10">
+    <div class="flex items-center justify-between gap-3">
+      <div>
+        <span id="mobile-bag-label" class="font-mono text-[11px] text-pink-300 uppercase block">0 PEÇAS NA SACOLA</span>
+        <span id="mobile-bag-value" class="font-mono font-extrabold text-base text-white">R$ 0,00</span>
+      </div>
+      <a href="/#provador" class="touch-target rounded-xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold uppercase tracking-wider text-xs px-5 py-3 flex items-center justify-center transition">
+        Finalizar ↑
+      </a>
+    </div>
+  </div>
+
+  <script type="module" src="/scripts/app.js"></script>
+</body>
+</html>

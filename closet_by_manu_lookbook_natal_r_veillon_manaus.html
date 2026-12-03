@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Closet By Manu — Lookbook Fim de Ano | Parque das Laranjeiras, Manaus</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tipografia Contemporânea Fashion Studio -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            manuBlack: '#0B0B0C',      // Preto galeria moderno
+            manuWhite: '#FFFFFF',      // Branco puro editorial
+            manuStone: '#F4F3F1',      // Cinza quente de estúdio
+            manuBlush: '#FDF2F6',      // Rosa claro sutil
+            manuAccent: '#C83E6B',     // Framboesa / Rose Editorial
+            manuAccentDark: '#9F2B51', // Tom profundo hover
+            manuLine: '#E6E4E0'        // Divisórias arquitetônicas
+          },
+          fontFamily: {
+            display: ['"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      background-color: #FFFFFF;
+      color: #0B0B0C;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .studio-shadow {
+      box-shadow: 0 24px 48px -18px rgba(11, 11, 12, 0.16);
+    }
+
+    .lookbook-tile img {
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .lookbook-tile:hover img {
+      transform: scale(1.04);
+    }
+
+    .pill-active {
+      background-color: #C83E6B !important;
+      color: #FFFFFF !important;
+      border-color: #C83E6B !important;
+    }
+
+    .size-chip-active {
+      background-color: #0B0B0C !important;
+      color: #FFFFFF !important;
+      border-color: #0B0B0C !important;
+    }
+
+    button, input, a.touch-btn {
+      min-height: 48px;
+    }
+  </style>
+</head>
+<body class="selection:bg-manuAccent selection:text-white pb-24 md:pb-0">
+
+  <!-- =========================================================================
+       1. CABEÇALHO ARQUITETÔNICO MINIMALISTA (ESTILO ESTÚDIO DE MODA)
+       ========================================================================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-manuLine">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
+      
+      <!-- Identidade Closet By Manu -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-manuBlack text-white flex items-center justify-center font-display font-extrabold text-lg tracking-tighter shrink-0 group-hover:bg-manuAccent transition-colors">
+          CM
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-manuBlack block leading-none">
+            Closet By Manu
+          </span>
+          <span class="font-sans text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-manuAccent block mt-1">
+            @CLOSET.MANU • MANAUS
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Central Limpa (Desktop) -->
+      <nav aria-label="Seções" class="hidden md:flex items-center gap-7 text-xs font-bold uppercase tracking-widest text-stone-600">
+        <a href="#lookbook" class="hover:text-manuBlack transition">Lookbook Dezembro</a>
+        <a href="#provador" class="hover:text-manuBlack transition">Provador & Reserva</a>
+        <a href="#endereco" class="hover:text-manuBlack transition">Loja Flores</a>
+      </nav>
+
+      <!-- Botões de Ação -->
+      <div class="flex items-center gap-2">
+        <a
+          href="https://www.instagram.com/Closet.Manu/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden sm:inline-flex touch-btn rounded-xl border border-manuLine hover:border-manuBlack text-manuBlack font-bold text-xs uppercase tracking-wider px-4 py-2.5 items-center justify-center transition"
+        >
+          Instagram ↗
+        </a>
+        <a
+          href="#provador"
+          class="touch-btn rounded-xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold text-xs uppercase tracking-wider px-4 sm:px-5 py-2.5 inline-flex items-center justify-center gap-2 shadow-sm transition"
+        >
+          <span>Sacola</span>
+          <span id="nav-bag-badge" class="bg-white text-manuAccent font-mono text-xs font-extrabold px-2 py-0.5 rounded-lg">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       2. HERO SPLIT-GALLERY (FOCO VISUAL EM VITRINE DE REVISTA)
+       ========================================================================= -->
+  <section class="border-b border-manuLine bg-manuStone">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+      
+      <!-- Coluna Esquerda: Galeria Assimétrica de 2 Fotos Reais (6 Colunas) -->
+      <div class="lg:col-span-6 grid grid-cols-12 gap-3 sm:gap-4 items-end">
+        <div class="col-span-7 rounded-3xl overflow-hidden bg-white border border-manuLine studio-shadow aspect-[3/4] relative">
+          <img
+            src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=85"
+            alt="Editorial Closet By Manu Fim de Ano"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x800/0B0B0C/FFFFFF?text=CLOSET+BY+MANU';"
+            class="w-full h-full object-cover"
+          />
+          <span class="absolute bottom-3 left-3 bg-white/95 backdrop-blur-sm text-manuBlack font-mono text-[11px] font-bold px-3 py-1 rounded-full">
+            DROP FESTAS ’26
+          </span>
+        </div>
+
+        <div class="col-span-5 space-y-3 sm:space-y-4">
+          <div class="rounded-3xl overflow-hidden bg-white border border-manuLine studio-shadow aspect-[3/3.6] relative">
+            <img
+              src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=700&q=85"
+              alt="Looks selecionados Closet By Manu"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x600/C83E6B/FFFFFF?text=LOOKBOOK';"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <div class="bg-manuBlack text-white rounded-2xl p-4">
+            <span class="font-mono text-[11px] text-pink-300 uppercase block">AVALIAÇÃO GOOGLE</span>
+            <span class="font-display font-extrabold text-lg block mt-0.5">★★★★★ 5.0</span>
+            <span class="text-xs text-stone-300 block">Parque das Laranjeiras</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coluna Direita: Proposta Direta & Atalhos (6 Colunas) -->
+      <div class="lg:col-span-6 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-manuBlush border border-manuAccent/25 text-manuAccent font-mono text-xs font-bold uppercase px-4 py-1.5 rounded-full">
+          <span>✨ COLEÇÃO NATAL & RÉVEILLON • VAGAS NO PROVADOR</span>
+        </div>
+
+        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[54px] leading-[1.05] tracking-tight text-manuBlack">
+          Looks desejados de dezembro, sem esperar resposta no Direct.
+        </h1>
+
+        <p class="text-base sm:text-lg text-stone-700 leading-relaxed max-w-xl">
+          Navegue pelo nosso lookbook de fim de ano, toque no seu tamanho (<strong class="text-manuBlack">P, M, G</strong>) e envie sua lista pronta direto para o WhatsApp da <strong class="text-manuBlack">Closet By Manu</strong>.
+        </p>
+
+        <!-- Barra de Vantagens em Linha -->
+        <div class="bg-white rounded-2xl border border-manuLine p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <span class="font-mono text-[11px] font-bold text-manuAccent uppercase block">PROVADOR FÍSICO</span>
+            <span class="font-bold text-sm text-manuBlack">Cj. Pq. das Palmeiras</span>
+          </div>
+          <div class="sm:border-l sm:border-manuLine sm:pl-4">
+            <span class="font-mono text-[11px] font-bold text-manuAccent uppercase block">DELIVERY MANAUS</span>
+            <span class="font-bold text-sm text-manuBlack">Envio rápido no mesmo dia</span>
+          </div>
+          <div class="sm:border-l sm:border-manuLine sm:pl-4">
+            <span class="font-mono text-[11px] font-bold text-manuAccent uppercase block">DOMINGO ABERTA</span>
+            <span class="font-bold text-sm text-manuBlack">Atendimento especial</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+          <a
+            href="#lookbook"
+            class="touch-btn rounded-2xl bg-manuBlack hover:bg-manuAccent text-white font-bold uppercase tracking-wider text-xs sm:text-sm px-8 py-4 flex items-center justify-center text-center shadow-md transition"
+          >
+            Abrir Lookbook Completo ↓
+          </a>
+          <a
+            id="hero-wa-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="touch-btn rounded-2xl bg-white hover:bg-manuBlush border-2 border-manuBlack text-manuBlack font-bold uppercase tracking-wider text-xs sm:text-sm px-7 py-4 flex items-center justify-center text-center transition"
+          >
+            WhatsApp (92) 99433-4600 ↗
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. LOOKBOOK INTERATIVO COM FILTRO HORIZONTAL & MODAL DE DETALHES
+       ========================================================================= -->
+  <section id="lookbook" class="max-w-7xl mx-auto px-4 sm:px-6 py-14 border-b border-manuLine">
+    
+    <!-- Cabeçalho + Filtros Alinhados Lado a Lado -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
+      <div>
+        <span class="font-mono text-xs uppercase tracking-[0.2em] text-manuAccent font-bold block mb-2">
+          CURADORIA EXCLUSIVA • @CLOSET.MANU
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-manuBlack leading-tight">
+          Lookbook de Fim de Ano
+        </h2>
+      </div>
+
+      <!-- Abas sempre alinhadas lado a lado -->
+      <div id="category-bar" class="flex flex-nowrap items-center gap-1.5 sm:gap-2.5 overflow-x-auto pb-1">
+        <!-- Renderizado via JS -->
+      </div>
+    </div>
+
+    <!-- Grade Editorial de 4 Colunas no Desktop / 2 no Tablet / 1 no Mobile -->
+    <div id="lookbook-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <!-- Renderizado via JS -->
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. PROVADOR & RESERVA EXPRESSA (PAINEL DUPLO ESTILO CHECKOUT DE ESTÚDIO)
+       ========================================================================= -->
+  <section id="provador" class="bg-manuStone border-b border-manuLine py-14">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="bg-white rounded-[32px] border border-manuLine overflow-hidden studio-shadow grid grid-cols-1 lg:grid-cols-12">
+        
+        <!-- Coluna Esquerda (Escura): Resumo da Sacola -->
+        <div class="lg:col-span-5 bg-manuBlack text-white p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-widest text-pink-300 block">
+              SACOLA DE RESERVA
+            </span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-1">
+              Suas peças escolhidas
+            </h2>
+            <p class="text-sm text-stone-300 mt-2">
+              Adicione os looks no catálogo acima para garantir seu tamanho antes de ir até a loja ou pedir delivery.
+            </p>
+
+            <div id="bag-list" class="mt-6 space-y-3 max-h-72 overflow-y-auto pr-1">
+              <div class="rounded-2xl border border-white/15 bg-white/5 p-4 text-sm text-stone-300">
+                Sua sacola está vazia. Toque em <strong>"+ Reservar"</strong> em qualquer look acima.
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-white/15 flex items-center justify-between">
+            <div>
+              <span class="font-mono text-xs text-stone-400 uppercase block">VALOR ESTIMADO</span>
+              <span id="bag-total-price" class="font-mono font-extrabold text-2xl text-white">R$ 0,00</span>
+            </div>
+            <button type="button" id="clear-bag-btn" class="hidden font-mono text-xs uppercase underline text-pink-300 hover:text-white cursor-pointer" style="min-height: auto;">
+              Limpar
+            </button>
+          </div>
+        </div>
+
+        <!-- Coluna Direita (Clara): Opções de Retirada / Provador / Delivery -->
+        <div class="lg:col-span-7 p-6 sm:p-8 space-y-5">
+          <div>
+            <span class="font-mono text-xs font-bold uppercase tracking-wider text-manuAccent block">
+              FINALIZAR EM 1 TOQUE
+            </span>
+            <h3 class="font-display font-extrabold text-2xl text-manuBlack mt-0.5">
+              Como você quer garantir seus looks?
+            </h3>
+          </div>
+
+          <!-- 3 Modalidades Específicas de Boutique -->
+          <div>
+            <label class="block font-bold text-xs uppercase tracking-wider text-stone-600 mb-2">
+              1. Escolha a opção de atendimento
+            </label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <button type="button" data-service="Reservar para Retirar na Loja" class="service-pill pill-active rounded-xl border border-manuLine bg-manuStone text-manuBlack font-bold text-xs sm:text-sm px-3.5 py-3 text-center transition cursor-pointer">
+                Retirar na Loja
+              </button>
+              <button type="button" data-service="Separar no Provador (Vou experimentar)" class="service-pill rounded-xl border border-manuLine bg-manuStone hover:border-manuBlack text-manuBlack font-bold text-xs sm:text-sm px-3.5 py-3 text-center transition cursor-pointer">
+                Separar Provador
+              </button>
+              <button type="button" data-service="Delivery em Manaus" class="service-pill rounded-xl border border-manuLine bg-manuStone hover:border-manuBlack text-manuBlack font-bold text-xs sm:text-sm px-3.5 py-3 text-center transition cursor-pointer">
+                Delivery Manaus
+              </button>
+            </div>
+          </div>
+
+          <!-- Campos Simples -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="buyer-name" class="block font-bold text-xs uppercase tracking-wider text-stone-600 mb-2">
+                2. Seu nome
+              </label>
+              <input
+                id="buyer-name"
+                type="text"
+                placeholder="Ex: Juliana Lima"
+                class="w-full rounded-xl border border-manuLine bg-manuStone focus:bg-white focus:border-manuBlack text-manuBlack text-sm sm:text-base px-4 py-3 focus:outline-none transition"
+              />
+            </div>
+
+            <div id="buyer-neighborhood-box" class="hidden">
+              <label for="buyer-neighborhood" class="block font-bold text-xs uppercase tracking-wider text-stone-600 mb-2">
+                3. Bairro para entrega
+              </label>
+              <input
+                id="buyer-neighborhood"
+                type="text"
+                placeholder="Ex: Flores, Parque das Laranjeiras..."
+                class="w-full rounded-xl border border-manuLine bg-manuStone focus:bg-white focus:border-manuBlack text-manuBlack text-sm sm:text-base px-4 py-3 focus:outline-none transition"
+              />
+            </div>
+          </div>
+
+          <p id="checkout-warning" class="hidden rounded-xl bg-manuBlush border border-manuAccent text-manuAccentDark font-bold text-sm p-3.5"></p>
+
+          <button
+            id="send-whatsapp-btn"
+            type="button"
+            class="w-full rounded-2xl bg-manuAccent hover:bg-manuAccentDark text-white font-bold uppercase tracking-wider text-sm sm:text-base py-4 px-6 shadow-lg shadow-manuAccent/25 flex items-center justify-center gap-2.5 transition cursor-pointer"
+          >
+            <span>Enviar Reserva no WhatsApp</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. LOCALIZAÇÃO EXATA & RODAPÉ
+       ========================================================================= -->
+  <footer id="endereco" class="max-w-7xl mx-auto px-4 sm:px-6 py-14">
+    <div class="bg-manuStone rounded-[28px] border border-manuLine p-6 sm:p-9 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      
+      <div class="lg:col-span-5 space-y-2">
+        <span class="font-mono text-xs uppercase tracking-widest text-manuAccent font-bold block">
+          ENDEREÇO OFICIAL • FLORES
+        </span>
+        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-manuBlack">
+          Closet By Manu
+        </h3>
+        <p class="text-base font-bold text-stone-800">
+          R. Marquês Santa Cruz, 1, SL2 — Cj. Pq. das Palmeiras, Flores
+        </p>
+        <p class="text-sm text-stone-600">
+          Parque das Laranjeiras • Manaus - AM • Instagram: @Closet.Manu
+        </p>
+      </div>
+
+      <div class="lg:col-span-4 space-y-1.5">
+        <span class="font-mono text-xs uppercase tracking-widest text-manuAccent font-bold block">
+          FUNCIONAMENTO DEZEMBRO
+        </span>
+        <p class="text-sm sm:text-base text-manuBlack"><strong>Segunda a Sábado:</strong> 09h00 às 19h00</p>
+        <p class="text-sm sm:text-base text-manuBlack"><strong>Domingo:</strong> 09h00 às 13h00</p>
+      </div>
+
+      <div class="lg:col-span-3 flex flex-col gap-3">
+        <a id="footer-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="touch-btn rounded-xl bg-manuBlack hover:bg-manuAccent text-white font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3.5 text-center flex items-center justify-center transition">
+          WhatsApp (92) 99433-4600
+        </a>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=R.+Marqu%C3%AAs+Santa+Cruz,+1+-+Flores,+Manaus+-+AM"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="touch-btn rounded-xl bg-white border border-manuLine hover:border-manuBlack text-manuBlack font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3.5 text-center flex items-center justify-center transition"
+        >
+          Ver Rota no Maps ↗
+        </a>
+      </div>
+
+    </div>
+
+    <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-2 font-mono text-xs text-stone-500">
+      <span>CLOSET BY MANU • @CLOSET.MANU • LOOKBOOK FIM DE ANO</span>
+      <span>PARQUE DAS PALMEIRAS • FLORES, MANAUS - AM</span>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODAL QUICK-VIEW (VISUALIZAÇÃO AMPLIADA DA PEÇA SEM SAIR DA VITRINE)
+       ========================================================================= -->
+  <div id="quickview-modal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs p-4 flex items-center justify-center">
+    <div class="bg-white rounded-[28px] max-w-2xl w-full overflow-hidden shadow-2xl grid grid-cols-1 sm:grid-cols-12 relative">
+      <button
+        id="close-modal-btn"
+        type="button"
+        aria-label="Fechar detalhes"
+        class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-white/90 text-manuBlack hover:bg-manuBlack hover:text-white font-bold flex items-center justify-center shadow-md cursor-pointer"
+        style="min-height: 40px;"
+      >
+        ✕
+      </button>
+
+      <div class="sm:col-span-6 bg-manuStone aspect-[4/4.5] sm:aspect-auto">
+        <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
+      </div>
+
+      <div class="sm:col-span-6 p-6 flex flex-col justify-between space-y-4">
+        <div>
+          <span id="modal-tag" class="font-mono text-[11px] font-bold uppercase text-manuAccent block"></span>
+          <h3 id="modal-title" class="font-display font-extrabold text-2xl text-manuBlack mt-1"></h3>
+          <p id="modal-price" class="font-mono font-extrabold text-xl text-manuAccent mt-1"></p>
+          <p id="modal-desc" class="text-sm text-stone-600 mt-3 leading-relaxed"></p>
+        </div>
+
+        <div class="space-y-3 pt-2 border-t border-manuLine">
+          <div>
+            <span class="font-mono text-[11px] font-bold uppercase text-stone-500 block mb-2">TAMANHO:</span>
+            <div id="modal-sizes" class="flex flex-wrap gap-2"></div>
+          </div>
+          <button
+            id="modal-add-btn"
+            type="button"
+            class="w-full rounded-xl bg-manuBlack hover:bg-manuAccent text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 transition cursor-pointer"
+          >
+            Adicionar à Sacola
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       BARRA FIXA INFERIOR NO CELULAR
+       ========================================================================= -->
+  <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-manuBlack text-white px-4 py-3 shadow-2xl">
+    <div class="flex items-center justify-between gap-3">
+      <div>
+        <span id="mobile-bag-label" class="font-mono text-[11px] text-pink-300 uppercase block">0 PEÇAS NA SACOLA</span>
+        <span id="mobile-bag-value" class="font-mono font-extrabold text-base text-white">R$ 0,00</span>
+      </div>
+      <a href="#provador" class="touch-btn rounded-xl bg-manuAccent text-white font-bold uppercase tracking-wider text-xs px-5 py-3 flex items-center justify-center">
+        Reservar Agora ↑
+      </a>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       CONFIGURAÇÃO & INTERATIVIDADE CLOSET BY MANU
+       ========================================================================= -->
+  <script>
+    const MANU_CONFIG = {
+      storeName: "Closet By Manu",
+      instagram: "@Closet.Manu",
+      whatsappNumber: "5592994334600", // (92) 99433-4600
+      displayPhone: "(92) 99433-4600",
+      looks: [
+        {
+          id: 1,
+          category: "Réveillon",
+          tag: "RÉVEILLON • DESTAQUE",
+          name: "Conjunto Saia Midi & Cropped Off-White",
+          price: 149.90,
+          sizes: ["P", "M", "G"],
+          image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80",
+          desc: "Conjunto sofisticado em tecido texturizado leve com caimento impecável para a virada."
+        },
+        {
+          id: 2,
+          category: "Natal",
+          tag: "NATAL • MAIS PEDIDO",
+          name: "Vestido Drapeado Cereja Festas",
+          price: 134.90,
+          sizes: ["P", "M", "G"],
+          image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80",
+          desc: "Modelagem que valoriza a cintura com detalhe drapeado frontal e alças reguláveis."
+        },
+        {
+          id: 3,
+          category: "Conjuntos",
+          tag: "CONJUNTO ALFAIATARIA",
+          name: "Conjunto Colete & Short Alfaiataria",
+          price: 159.90,
+          sizes: ["P", "M", "G", "GG"],
+          image: "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=700&q=80",
+          desc: "Versátil para usar junto nas festas ou combinar separado no dia a dia."
+        },
+        {
+          id: 4,
+          category: "Presentes",
+          tag: "PRESENTE ATÉ R$ 99",
+          name: "Body Renda Delicada + Cinto Fino",
+          price: 89.90,
+          sizes: ["P", "M", "G"],
+          image: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80",
+          desc: "Opção certeira para presentear no amigo oculto ou montar produções noturnas."
+        },
+        {
+          id: 5,
+          category: "Réveillon",
+          tag: "BRILHO SUAVE",
+          name: "Vestido Longo Fenda Champanhe",
+          price: 179.90,
+          sizes: ["M", "G"],
+          image: "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=700&q=80",
+          desc: "Fluidez e elegância para festas de fim de ano, formaturas e celebrações."
+        },
+        {
+          id: 6,
+          category: "Natal",
+          tag: "EDIÇÃO LIMITADA",
+          name: "Macaquinho Laço Frontal Esmeralda",
+          price: 129.90,
+          sizes: ["P", "M", "G"],
+          image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80",
+          desc: "Conforto e estilo em uma peça única fresca para o clima de Manaus."
+        },
+        {
+          id: 7,
+          category: "Conjuntos",
+          tag: "TREND DEZEMBRO",
+          name: "Conjunto Pantalona & Top Faixa",
+          price: 164.90,
+          sizes: ["P", "M", "G"],
+          image: "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80",
+          desc: "Calça pantalona de cintura alta com movimento leve e acabamento premium."
+        },
+        {
+          id: 8,
+          category: "Presentes",
+          tag: "KIT PRESENTE",
+          name: "T-Shirt Bordada + Clutch Festas",
+          price: 94.90,
+          sizes: ["P", "M", "G", "GG"],
+          image: "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=700&q=80",
+          desc: "Acompanha embalagem especial da Closet By Manu pronta para presente."
+        }
+      ]
+    };
+
+    let currentCategory = "Todos";
+    let chosenSizes = {};
+    let bagItems = [];
+    let selectedService = "Reservar para Retirar na Loja";
+    let activeModalLook = null;
+
+    function formatBRL(v) {
+      return v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+    }
+
+    // Links diretos de WhatsApp
+    const directMsg = encodeURIComponent(`Olá, *${MANU_CONFIG.storeName}*! Vi o lookbook de fim de ano e gostaria de atendimento.`);
+    const directUrl = `https://wa.me/${MANU_CONFIG.whatsappNumber}?text=${directMsg}`;
+    document.getElementById("hero-wa-btn").href = directUrl;
+    document.getElementById("footer-wa-link").href = directUrl;
+
+    // Filtros alinhados lado a lado
+    const categoryBar = document.getElementById("category-bar");
+    const categories = ["Todos", ...new Set(MANU_CONFIG.looks.map((l) => l.category))];
+
+    function renderCategoryBar() {
+      categoryBar.innerHTML = "";
+      categories.forEach((cat) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `shrink-0 whitespace-nowrap rounded-xl border border-manuLine px-3.5 sm:px-5 py-2 sm:py-2.5 text-[11px] sm:text-xs font-bold uppercase tracking-wider transition cursor-pointer ${
+          currentCategory === cat ? "pill-active" : "bg-manuStone text-manuBlack hover:border-manuBlack"
+        }`;
+        btn.textContent = cat === "Todos" ? "Todos os Looks" : cat;
+        btn.addEventListener("click", () => {
+          currentCategory = cat;
+          renderCategoryBar();
+          renderLookbook();
+        });
+        categoryBar.appendChild(btn);
+      });
+    }
+
+    // Renderizar Lookbook Grid
+    const lookbookGrid = document.getElementById("lookbook-grid");
+
+    function renderLookbook() {
+      const list = currentCategory === "Todos"
+        ? MANU_CONFIG.looks
+        : MANU_CONFIG.looks.filter((l) => l.category === currentCategory);
+
+      lookbookGrid.innerHTML = "";
+      list.forEach((look) => {
+        if (!chosenSizes[look.id]) chosenSizes[look.id] = look.sizes[0];
+
+        const tile = document.createElement("article");
+        tile.className = "lookbook-tile bg-white rounded-3xl border border-manuLine overflow-hidden flex flex-col justify-between hover:border-manuBlack/40 transition";
+
+        const sizeChips = look.sizes.map((sz) => {
+          const active = chosenSizes[look.id] === sz;
+          return `
+            <button
+              type="button"
+              data-id="${look.id}"
+              data-sz="${sz}"
+              class="tile-size-btn w-9 h-9 rounded-lg border border-manuLine font-mono text-xs font-bold transition cursor-pointer ${
+                active ? "size-chip-active" : "bg-manuStone text-manuBlack hover:border-manuBlack"
+              }"
+              style="min-height: 36px;"
+            >
+              ${sz}
+            </button>
+          `;
+        }).join("");
+
+        tile.innerHTML = `
+          <div>
+            <div class="relative aspect-[3/3.6] bg-manuStone overflow-hidden cursor-pointer open-modal-trigger" data-look-id="${look.id}">
+              <img
+                src="${look.image}"
+                alt="${look.name}"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x720/F4F3F1/0B0B0C?text=${encodeURIComponent(look.name)}';"
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-3 left-3 bg-white/95 backdrop-blur-xs text-manuBlack font-mono text-[10px] font-bold uppercase px-2.5 py-1 rounded-lg">
+                ${look.tag}
+              </span>
+              <span class="absolute bottom-3 right-3 bg-manuBlack/85 text-white font-mono text-[10px] font-bold uppercase px-2.5 py-1 rounded-lg">
+                Ampliar +
+              </span>
+            </div>
+
+            <div class="p-4 pb-2">
+              <h3 class="font-display font-bold text-lg text-manuBlack leading-snug">
+                ${look.name}
+              </h3>
+              <p class="font-mono font-extrabold text-base text-manuAccent mt-1">
+                ${formatBRL(look.price)}
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 pt-2 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-mono text-[10px] font-bold uppercase text-stone-500">TAM:</span>
+              <div class="flex gap-1.5">${sizeChips}</div>
+            </div>
+
+            <button
+              type="button"
+              data-reserve-id="${look.id}"
+              class="tile-reserve-btn w-full rounded-xl bg-manuBlack hover:bg-manuAccent text-white font-bold text-xs uppercase tracking-wider py-3 px-4 transition cursor-pointer"
+            >
+              + Reservar (${chosenSizes[look.id]})
+            </button>
+          </div>
+        `;
+
+        lookbookGrid.appendChild(tile);
+      });
+
+      // Eventos de tamanho no card
+      document.querySelectorAll(".tile-size-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          const id = Number(b.getAttribute("data-id"));
+          chosenSizes[id] = b.getAttribute("data-sz");
+          renderLookbook();
+        });
+      });
+
+      // Eventos de adicionar à sacola
+      document.querySelectorAll(".tile-reserve-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          const id = Number(b.getAttribute("data-reserve-id"));
+          addLookToBag(id, chosenSizes[id]);
+        });
+      });
+
+      // Eventos de abrir Quick-View
+      document.querySelectorAll(".open-modal-trigger").forEach((el) => {
+        el.addEventListener("click", () => {
+          const id = Number(el.getAttribute("data-look-id"));
+          openQuickView(id);
+        });
+      });
+    }
+
+    function addLookToBag(id, size) {
+      const look = MANU_CONFIG.looks.find((l) => l.id === id);
+      if (!look) return;
+
+      const existing = bagItems.find((item) => item.id === id && item.size === size);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        bagItems.push({ id: look.id, name: look.name, size, price: look.price, qty: 1 });
+      }
+      renderBag();
+      document.getElementById("provador").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Quick-View Modal
+    const modal = document.getElementById("quickview-modal");
+    function openQuickView(id) {
+      const look = MANU_CONFIG.looks.find((l) => l.id === id);
+      if (!look) return;
+      activeModalLook = look;
+
+      document.getElementById("modal-img").src = look.image;
+      document.getElementById("modal-img").alt = look.name;
+      document.getElementById("modal-tag").textContent = look.tag;
+      document.getElementById("modal-title").textContent = look.name;
+      document.getElementById("modal-price").textContent = formatBRL(look.price);
+      document.getElementById("modal-desc").textContent = look.desc;
+
+      renderModalSizes();
+      modal.classList.remove("hidden");
+    }
+
+    function renderModalSizes() {
+      if (!activeModalLook) return;
+      const box = document.getElementById("modal-sizes");
+      box.innerHTML = "";
+      activeModalLook.sizes.forEach((sz) => {
+        const active = chosenSizes[activeModalLook.id] === sz;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `w-11 h-11 rounded-xl border border-manuLine font-mono text-xs font-bold cursor-pointer ${
+          active ? "size-chip-active" : "bg-manuStone text-manuBlack"
+        }`;
+        btn.style.minHeight = "44px";
+        btn.textContent = sz;
+        btn.addEventListener("click", () => {
+          chosenSizes[activeModalLook.id] = sz;
+          renderModalSizes();
+          renderLookbook();
+        });
+        box.appendChild(btn);
+      });
+    }
+
+    document.getElementById("close-modal-btn").addEventListener("click", () => modal.classList.add("hidden"));
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) modal.classList.add("hidden");
+    });
+
+    document.getElementById("modal-add-btn").addEventListener("click", () => {
+      if (!activeModalLook) return;
+      modal.classList.add("hidden");
+      addLookToBag(activeModalLook.id, chosenSizes[activeModalLook.id]);
+    });
+
+    // Sacola
+    function renderBag() {
+      const listEl = document.getElementById("bag-list");
+      const totalEl = document.getElementById("bag-total-price");
+      const badgeEl = document.getElementById("nav-bag-badge");
+      const mobileLabel = document.getElementById("mobile-bag-label");
+      const mobileVal = document.getElementById("mobile-bag-value");
+      const clearBtn = document.getElementById("clear-bag-btn");
+
+      const count = bagItems.reduce((s, i) => s + i.qty, 0);
+      const total = bagItems.reduce((s, i) => s + i.price * i.qty, 0);
+
+      badgeEl.textContent = count;
+      mobileLabel.textContent = `${count} ${count === 1 ? "PEÇA" : "PEÇAS"} NA SACOLA`;
+      totalEl.textContent = formatBRL(total);
+      mobileVal.textContent = formatBRL(total);
+
+      if (bagItems.length === 0) {
+        clearBtn.classList.add("hidden");
+        listEl.innerHTML = `<div class="rounded-2xl border border-white/15 bg-white/5 p-4 text-sm text-stone-300">Sua sacola está vazia. Toque em <strong>"+ Reservar"</strong> em qualquer look acima.</div>`;
+        return;
+      }
+
+      clearBtn.classList.remove("hidden");
+      listEl.innerHTML = "";
+      bagItems.forEach((item, idx) => {
+        const div = document.createElement("div");
+        div.className = "rounded-2xl border border-white/15 bg-white/10 p-3.5 flex items-center justify-between gap-3";
+        div.innerHTML = `
+          <div>
+            <span class="font-bold text-sm text-white block">${item.qty}x ${item.name}</span>
+            <span class="font-mono text-xs text-pink-300">Tam: ${item.size} • ${formatBRL(item.price * item.qty)}</span>
+          </div>
+          <button type="button" class="font-mono text-xs text-stone-300 hover:text-white underline cursor-pointer" style="min-height: 32px;">Remover</button>
+        `;
+        div.querySelector("button").addEventListener("click", () => {
+          bagItems.splice(idx, 1);
+          renderBag();
+        });
+        listEl.appendChild(div);
+      });
+    }
+
+    document.getElementById("clear-bag-btn").addEventListener("click", () => {
+      bagItems = [];
+      renderBag();
+    });
+
+    // Opções de atendimento
+    const serviceBtns = document.querySelectorAll(".service-pill");
+    const neighborhoodBox = document.getElementById("buyer-neighborhood-box");
+
+    serviceBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        serviceBtns.forEach((b) => b.classList.remove("pill-active"));
+        btn.classList.add("pill-active");
+        selectedService = btn.getAttribute("data-service");
+        neighborhoodBox.classList.toggle("hidden", !selectedService.startsWith("Delivery"));
+      });
+    });
+
+    // Envio WhatsApp
+    document.getElementById("send-whatsapp-btn").addEventListener("click", () => {
+      const warn = document.getElementById("checkout-warning");
+      const buyerName = document.getElementById("buyer-name").value.trim();
+      const buyerNeighborhood = document.getElementById("buyer-neighborhood").value.trim();
+
+      if (bagItems.length === 0) {
+        warn.textContent = "Selecione pelo menos 1 peça no lookbook acima antes de enviar.";
+        warn.classList.remove("hidden");
+        return;
+      }
+      warn.classList.add("hidden");
+
+      const total = bagItems.reduce((s, i) => s + i.price * i.qty, 0);
+      const itemsText = bagItems.map((i) => `• ${i.qty}x *${i.name}* (Tam: *${i.size}*) — ${formatBRL(i.price * i.qty)}`);
+
+      const messageLines = [
+        `Olá, *${MANU_CONFIG.storeName}*! Vim pelo lookbook online e quero reservar:`,
+        `--------------------------------`,
+        ...itemsText,
+        `--------------------------------`,
+        `*Total estimado:* ${formatBRL(total)}`,
+        `*Atendimento:* ${selectedService}`,
+        buyerName ? `*Cliente:* ${buyerName}` : null,
+        selectedService.startsWith("Delivery") && buyerNeighborhood ? `*Bairro:* ${buyerNeighborhood}` : null,
+        `--------------------------------`,
+        `Pode confirmar a disponibilidade pra mim?`
+      ].filter(Boolean);
+
+      window.open(`https://wa.me/${MANU_CONFIG.whatsappNumber}?text=${encodeURIComponent(messageLines.join("\n"))}`, "_blank", "noopener,noreferrer");
+    });
+
+    renderCategoryBar();
+    renderLookbook();
+    renderBag();
+  </script>
+</body>
+</html>
